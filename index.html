@@ -3,9 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Landing Page</title>
+    <style>
+        :root { --primary: #0f766e; --dark: #0f172a; }
+        body { font-family: sans-serif; margin: 0; color: var(--dark); }
+        .hero { text-align: center; padding: 60px 5%; background: #f1f8f5; }
+        .btn { padding: 10px 20px; background: var(--primary); color: white; text-decoration: none; }
+        .features { padding: 40px 5%; text-align: center; }
+    </style>
 </head>
 <body>
-    <p>Ruplai is the .......</p>
+    <header class="hero">
+        <h1>Headline</h1>
+        <p>Short description of the product or service.</p>
+        <a href="#" class="btn">Get Started</a>
+    </header>
+    <section class="features">
+        <h2>Features</h2>
+        <p>Feature 1: Benefit description.</p>
+        <p>Feature 2: Benefit description.</p>
+    </section>
 </body>
 </html>
